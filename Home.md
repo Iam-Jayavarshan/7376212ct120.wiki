@@ -26,6 +26,11 @@ To create a folder and file and just copy the tutorial https://go.dev/doc/tutori
 
 ![ext](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/83e72e74-aeb3-45f4-9589-c99f2d15afe0)
 
+**# Docker Code**
+
+![Capture](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/d84bd509-cb5f-4018-98e6-d9b206103b1a)
+
+
 
 **# Docker Image in Docker Hub**
 
