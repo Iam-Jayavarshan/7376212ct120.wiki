@@ -10,4 +10,25 @@ dowload postman https://identity.getpostman.com/ and install setup
 
 Go successfully install in desktop
 
-To create a folder and file and just copy the tutorial https://go.dev/doc/tutorial/getting-started and the run the program 
+To create a folder and file and just copy the tutorial https://go.dev/doc/tutorial/getting-started and the run the program
+
+**# #Hello World in Golang**
+
+![HELLO WORLD](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/54f20f1a-d313-4536-9f88-386d2948ec13)
+
+
+**# Importing External Packages**
+
+![external](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/6ffc7a9c-3ee4-4752-b5f9-086f9ef56c08)
+
+
+**# creating a greetings directory and go mod file using go mod init example.com/greetings**
+
+![ext](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/83e72e74-aeb3-45f4-9589-c99f2d15afe0)
+
+
+**# Docker Image in Docker Hub**
+
+![c1](https://github.com/Iam-Jayavarshan/7376212ct120/assets/100326642/925e4c2f-57b4-4069-b22d-4adc7db734cb)
+
+
